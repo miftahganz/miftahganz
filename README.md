@@ -1,154 +1,84 @@
-<div align="center">
+<p align="center">
+  <img src="./header.svg" alt="Miftah Azzam, Full-stack Developer" width="100%">
+</p>
 
-<img src="./assets/hero.svg" width="100%" alt="Miftah — Software Engineer, building useful things."/>
+<p align="center">
+  <a href="#-about">About</a> ·
+  <a href="#-work">Work</a> ·
+  <a href="#-contact">Contact</a> ·
+  <a href="#-toolbox">Toolbox</a> ·
+  <a href="#-direction">Direction</a>
+</p>
 
-<br/>
+## 👋 About
 
-<a href="https://miftah.eu.cc"><img src="https://img.shields.io/badge/WEBSITE-miftah.eu.cc-171717?style=flat-square&labelColor=171717&color=e6a15a" /></a>
-<a href="https://github.com/miftahganz?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-171717?style=flat-square&labelColor=171717&color=e6a15a" /></a>
-<a href="https://github.com/miftahganz"><img src="https://komarev.com/ghpvc/?username=miftahganz&style=flat-square&color=171717&label=PROFILE+VIEWS" /></a>
+I like turning ideas into software people can actually use, and understanding how the systems underneath work: backend, infrastructure, and product design.
 
-</div>
+```ts
+const miftah = {
+  role: "Full-stack Developer",
+  builds: ["web apps", "native apps", "server tools"],
+  exploring: ["algorithms", "system architecture", "AI"],
+  values: ["simplicity", "consistency", "performance"],
+};
+```
 
-<br/>
+## 🚀 Work
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<p align="center">
+  <a href="https://miftah.eu.cc/projects"><img src="https://img.shields.io/badge/Projects_%26_Reels-miftah.eu.cc-0969da?style=for-the-badge" alt="Projects and reels on my portfolio"></a>
+  <a href="https://github.com/miftahganzz?tab=repositories"><img src="https://img.shields.io/badge/Source_Code-Repositories-1f2328?style=for-the-badge&logo=github" alt="Browse my repositories"></a>
+</p>
 
-## 01 / A little context
+## 📬 Contact
 
-I build software and enjoy figuring out how complex things work.
+<p align="center">
+  <a href="mailto:contact@miftah.eu.cc"><img src="https://img.shields.io/badge/Email-contact%40miftah.eu.cc-555?style=flat-square" alt="Email"></a>
+  <a href="https://t.me/miftahganzz"><img src="https://img.shields.io/badge/Telegram-%40miftahganzz-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
 
-Most of my time goes into application development, backend systems, infrastructure, and exploring what becomes possible with AI.
+## 🧰 Toolbox
 
-I like products that feel considered: useful by design, simple to understand, and solid under the hood.
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,go,swift,dart,python,php" alt="TypeScript, JavaScript, Go, Swift, Dart, Python, PHP">
 
-</td>
-<td width="42%" valign="top">
+**Web and apps**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,flutter" alt="React, Next.js, Node.js, Express, Laravel, Flutter">
 
-### CURRENTLY
+**Data and infrastructure**<br>
+<img src="https://skillicons.dev/icons?i=supabase,docker,cloudflare,linux,git,github" alt="Supabase, Docker, Cloudflare, Linux, Git, GitHub">
 
-**Learning**  
-Computer science · algorithms
+<!-- MOTION REEL: add reel.gif to the repo root, then remove this comment's first and last lines
+## 🎞️ Motion Reel
 
-**Building**  
-Developer tools · applications
+<p align="center">
+  <a href="https://miftah.eu.cc/projects"><img src="./reel.gif" alt="Motion graphics reel" width="100%"></a>
+</p>
+-->
 
-**Exploring**  
-AI · system design · UX
+## 📊 GitHub Stats
 
-**Based in**  
-Indonesia 🇮🇩
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=miftahganzz&theme=dark&hide_border=true&ring=f0b429&fire=f0b429&currStreakLabel=f0b429" alt="GitHub contribution streak">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=miftahganzz&theme=github_dark" alt="GitHub profile summary" width="100%">
+</p>
 
-</td>
-</tr>
-</table>
+## 🐍 Contributions
 
-## 02 / Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miftahganzz/miftahganzz/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/miftahganzz/miftahganzz/output/snake.svg" width="100%">
+</picture>
 
-A few experiments and products from my workbench.
+## 🧭 Direction
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [01 — Pulse](https://github.com/miftahganz/Pulse)
-
-**Native macOS · Infrastructure**
-
-A lightweight native macOS app for monitoring VPS infrastructure, built with a Swift client and Go agent.
-
-`SWIFT` `GO` `MACOS`
-
-</td>
-<td width="50%" valign="top">
-
-### [02 — Movnix](https://movnix.web.id)
-
-**Web · Entertainment**
-
-A movie discovery and watch-party project, focused on making shared viewing feel simple.
-
-`NEXT.JS` `SUPABASE` `TANSTACK`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [03 — TikSave](https://tiksave.web.id)
-
-**Cross-platform · Utility**
-
-A media utility project spanning macOS and Android.
-
-`FLUTTER` `DART`
-
-</td>
-<td width="50%" valign="top">
-
-### [04 — Bochi](https://my.bochi.space)
-
-**Infrastructure · Platform**
-
-A WhatsApp bot hosting and management service.
-
-`NODE.JS` `AUTOMATION` `VPS`
-
-</td>
-</tr>
-</table>
-
-<p align="right"><sub>More work → <a href="https://github.com/miftahganz?tab=repositories">browse all repositories</a></sub></p>
-
-## 03 / Tools I reach for
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,go,swift,dart,php,react,nextjs,nodejs,tailwind,supabase,docker,cloudflare,linux,git&perline=8" alt="Technologies and tools" />
-
-</div>
-
-<details>
-<summary><b>How I tend to work</b></summary>
-<br/>
-
-- **Languages:** JavaScript, TypeScript, Python, Go, Swift, Dart, PHP
-- **Frontend:** React, Next.js, TanStack
-- **Backend:** Node.js, REST APIs, Laravel
-- **Infrastructure:** Docker, Cloudflare, Tailscale, Linux
-- **Platforms:** macOS, Android, Web
-
-</details>
-
-## 04 / GitHub, lately
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=miftahganz&show_icons=true&hide_title=true&hide_border=true&rank_icon=percentile&include_all_commits=true&bg_color=00000000&text_color=8b8b8b&icon_color=e6a15a&title_color=e6a15a" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miftahganz&layout=compact&hide_border=true&bg_color=00000000&text_color=8b8b8b&title_color=e6a15a&langs_count=6" alt="Most used languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=miftahganz&bg_color=00000000&color=8b8b8b&line=e6a15a&point=e6a15a&area=true&area_color=e6a15a&hide_border=true" width="100%" alt="Contribution activity graph" />
-
-</div>
-
-## 05 / A note on building
-
-> Good software is not just code that works. It's a clear answer to a real problem.
-
-I'm interested in the details behind useful products: the architecture, the trade-offs, the interface, and the reason the thing should exist in the first place.
+- [x] Ship my own products
+- [ ] Strengthen computer science fundamentals
+- [ ] Go deeper into algorithms and problem solving
+- [ ] Build with AI and machine learning
 
 ---
 
-<div align="center">
-
-**HAVE SOMETHING INTERESTING IN MIND?**
-
-[Open an issue](https://github.com/miftahganz) · [Explore my work](https://github.com/miftahganz?tab=repositories) · [Visit my website](https://miftah.eu.cc)
-
-<sub>Built with curiosity. Updated as I build.</sub>
-
-</div>
+<p align="center"><i>From ideas to working software.</i></p>
