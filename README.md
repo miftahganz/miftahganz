@@ -4,10 +4,19 @@
 
 <p align="center">
   <a href="#-about">About</a> ·
-  <a href="#-work">Work</a> ·
-  <a href="#-contact">Contact</a> ·
   <a href="#-toolbox">Toolbox</a> ·
   <a href="#-direction">Direction</a>
+</p>
+
+
+<p align="center">
+  <a href="https://miftah.eu.cc/projects"><img src="https://img.shields.io/badge/Projects_%26_Reels-miftah.eu.cc-0969da?style=for-the-badge" alt="Projects and reels on my portfolio"></a>
+  <a href="https://github.com/miftahganzz?tab=repositories"><img src="https://img.shields.io/badge/Source_Code-Repositories-1f2328?style=for-the-badge&logo=github" alt="Browse my repositories"></a>
+</p>
+
+<p align="center">
+  <a href="mailto:contact@miftah.eu.cc"><img src="https://img.shields.io/badge/Email-contact%40miftah.eu.cc-555?style=flat-square" alt="Email"></a>
+  <a href="https://t.me/miftahganzz"><img src="https://img.shields.io/badge/Telegram-%40miftahganzz-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
 ## 👋 About
@@ -22,20 +31,6 @@ const miftah = {
   values: ["simplicity", "consistency", "performance"],
 };
 ```
-
-## 🚀 Work
-
-<p align="center">
-  <a href="https://miftah.eu.cc/projects"><img src="https://img.shields.io/badge/Projects_%26_Reels-miftah.eu.cc-0969da?style=for-the-badge" alt="Projects and reels on my portfolio"></a>
-  <a href="https://github.com/miftahganzz?tab=repositories"><img src="https://img.shields.io/badge/Source_Code-Repositories-1f2328?style=for-the-badge&logo=github" alt="Browse my repositories"></a>
-</p>
-
-## 📬 Contact
-
-<p align="center">
-  <a href="mailto:contact@miftah.eu.cc"><img src="https://img.shields.io/badge/Email-contact%40miftah.eu.cc-555?style=flat-square" alt="Email"></a>
-  <a href="https://t.me/miftahganzz"><img src="https://img.shields.io/badge/Telegram-%40miftahganzz-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-</p>
 
 ## 🧰 Toolbox
 
