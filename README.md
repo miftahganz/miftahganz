@@ -59,17 +59,17 @@ const miftah = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=miftahganzz&theme=dark&hide_border=true&ring=f0b429&fire=f0b429&currStreakLabel=f0b429" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=miftahganz&theme=dark&hide_border=true&ring=f0b429&fire=f0b429&currStreakLabel=f0b429" alt="GitHub contribution streak">
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=miftahganzz&theme=github_dark" alt="GitHub profile summary" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=miftahganz&theme=github_dark" alt="GitHub profile summary" width="100%">
 </p>
 
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miftahganzz/miftahganzz/output/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/miftahganzz/miftahganzz/output/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miftahganzz/miftahganz/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/miftahganzz/miftahganz/output/snake.svg" width="100%">
 </picture>
 
 ## 🧭 Direction
